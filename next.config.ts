@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* Otras opciones de configuración aquí si las tuvieras */
+  
+  // Mover fuera de 'experimental'
+  allowedDevOrigins: ["*.ngrok-free.app", "localhost:3000"],
 };
 
 export default nextConfig;
